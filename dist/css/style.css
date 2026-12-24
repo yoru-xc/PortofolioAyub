@@ -7,9 +7,10 @@
 }
 
 .container{
-    width: 80%;
+    width: 100%;
     margin-inline: auto;
 }
+
 
 @media (max-width: 992px) {
     .container {
@@ -97,6 +98,9 @@ object-position: center 15%;
 .hero-box img {
     width: 400px;
 }
+.hero-box img:hover{
+    transform: scale(1.4);
+}
 
 .hero-box h1{
     text-align: center;
@@ -113,6 +117,9 @@ object-position: center 15%;
 @media (max-width: 768px){
     .hero-box h1{
        font-size: 45px;
+    }
+    .hero-box img:hover{
+        transform: scale(1);
     }
 }
 
@@ -152,6 +159,9 @@ header svg{
     border-radius: 10px;
     margin-inline: auto;
     display: block;
+}
+.tentang-box img:hover{
+    transform: scale(1.5);
 }
 .tentang-box p{
     text-indent: 40px;
@@ -210,9 +220,12 @@ header svg{
     border-radius: 50px;
 }
 
-@media (max-width:992px) {
+@media (max-width:768px) {
     .tentang-box {
         grid-template-columns: 1fr;
+    }
+    .tentang-box img:hover{
+        transform: scale(1);
     }
     .tentang-box a{
        display: block;
@@ -221,110 +234,3 @@ header svg{
     }
 }
 /* Tentang */
-/* PNG Hobi */
-.fotohobi{
-    position: relative;
-    width: 100%;
-    height: auto;
-    overflow:hidden;
-}
-.fotohobi img{
-width: 100%;
-height: 350px;
-object-fit: cover;
-object-position: center 50%;
-display: block;
-}
-@media (max-width: 768px) {
-    .fotohobi  {
-        height: 150px !important;
-    }
-    .fotohobi img {
-        height: 100px !important;
-        object-fit: cover !important;
-    }
-}
-/* PNG Hobi*/
-/* FadeInSlide */
-@keyframes FadeInSlide {
-    0% {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    100% {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-/* FadeInSlide */
-/* animasi png hobi */
-.fotohobi {
-    position: relative;
-    width: 100%;
-    height: 250px;
-    overflow: hidden;
-   
-}
-.fotohobi img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 30%;
-     animation: FadeInSlide 1.2s ease-out forwards;
-}
-/* animasi png hobi */
-/* hobi */
-.hobihero {
-    padding-block: 50px;
-    display: grid;
-    grid-template-columns: 300px 1fr;
-    align-items: center;
-    gap: 50px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-.hobihero h1{
-    grid-column: 1/-1;
-    font-size: 38px;
-    margin-bottom: 20px;
-    font-family: 'Permanent Marker', cursive, sans-serif;
-    text-align: center;
-}
-.hobihero img {
-    width: 100%;
-    max-width: 250px;
-    padding: 10px 10px 0 10px;
-    background-color: #333333;
-    border: 1px solid white;
-    border-radius: 10px;
-    transform: translateX(-150px);
-    position: relative;
-    left: 150px;
-}
-
-.hobihero-text p {
-    text-indent: 40px;
-    line-height: 1,5;
-    text-align: justify;
-    margin-bottom: -10px;
-    font-size: 18px;
-}
-@media (max-width: 768px) {
-    .hobihero {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        padding-inline: 20px;
-    }
-    .hobihero img {
-        max-width: 200px !important;
-        margin: 0 auto;
-        transform: none;
-        left: 0 !important;
-    }
-    .hobihero-text {
-        text-indent: 0;
-        text-align: left;
-        font-size: 16px;
-    }
-}
-/* hobi */
