@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hobi - Portofolio Ayub</title>
-
+    <!-- Cursor -->
+     <link rel="stylesheet" href="./dist/css/main.css">
     <!-- CSS -->
      <link rel="stylesheet" href="./dist/css/stylehobi.css">
     <!-- CSS -->
@@ -21,6 +22,23 @@
 
     
 </head>
+  <!-- cursor -->
+   <div class="cursor"></div>
+    <script>
+    const cursor = document.querySelector('.cursor');
+
+        document.addEventListener('mousemove', e => {
+            cursor.setAttribute("style", "top: "+(e.pageY - 10)+"px; left: "+(e.pageX - 10)+"px;")
+        })
+
+        document.addEventListener('click', () => {
+            cursor.classList.add("expand");
+
+            setTimeout(() => {
+                cursor.classList.remove("expand");
+            }, 500)
+        })
+    </script>
 <body>
 <header>
     <!-- Navbar -->
@@ -52,18 +70,21 @@
     </div>
 
    <!-- JAPANESE -->
-<div class="japanese">
-  <figure class="ftjapanese satu">
-    <img src="assets/images/foto-kiri.jpg" alt="">
-  </figure>
-  <figure class="ftjapanese dua">
-    <img src="assets/images/20261109_155853.jpg" alt="">
-    <figcaption>JLPT N5</figcaption>
-  </figure>
-  <figure class="ftjapanese tiga">
-    <img src="assets/images/foto-kanan.jpg" alt="">
-  </figure>
-</div>
+<div class="demo" id="japanese">
+    <div class="japanese" tabindex="0" role="group" aria aria-label="Photo stack">
+      <figure class="ftsatu">
+        <img src="assets/images/foto-kiri.jpg" alt="">
+        <figcaption>Game</figcaption>
+      </figure>
+      <figure class="ftdua">
+          <img src="assets/images/20261109_155853.jpg" alt="">
+          <figcaption>JLPT N5</figcaption>
+      </figure>
+      <figure class="fttiga">
+          <img src="assets/images/foto-kanan.jpg" alt="">
+          <figcaption>anime</figcaption>
+      </figure>
+      </div>
 <!-- JAPANESE -->
 </div>
 </body>

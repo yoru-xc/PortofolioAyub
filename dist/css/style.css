@@ -147,7 +147,7 @@ header svg{
 }
 .tentang-box {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2,1fr);
     align-items: center;
     gap: 50px;
 }
@@ -168,6 +168,8 @@ header svg{
     line-height: 2;
     text-align: justify;
     margin-bottom: 30px;
+    max-width: 600px;
+    
 }
 .tentang-box p span{
    font-weight: bold;
@@ -227,10 +229,16 @@ header svg{
     .tentang-box img:hover{
         transform: scale(1);
     }
+    .tentang-box p {
+        max-width: 500px;
+        margin-inline: auto;
+    }
     .tentang-box a{
        display: block;
        width: fit-content;
        margin-inline: auto;
     }
 }
+
 /* Tentang */
+
