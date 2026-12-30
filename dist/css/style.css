@@ -22,7 +22,79 @@ body{
     background-color: #141414;
     color: #fff;
 }
-
+/* secret */
+.popup{
+    display: none ;
+    position: fixed;
+    inset: 0;
+    background: none;
+    backdrop-filter: blur(4px);
+    place-items: center;
+    padding: 16px;
+    z-index: 9999;
+}
+.popup.is-open{
+    display: grid;
+}
+.kotakpopup {
+    width: min(340px,100%);
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid rgb(255, 255, 255);
+    text-align: center;
+}
+.kotakpopup h2{
+    margin: 0 0 6px;
+    font-size: 1.4rem;
+}
+.kotakpopup p {
+    margin: 0 0 18px;
+    color: white;
+    font-size: 0.95rem;
+}
+.password {
+    text-align: left;
+    margin-bottom: 14px;
+}
+.password h3 {
+    margin: 0 0 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+}
+.pass-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #0f0f0f;
+  color: #ffffff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.passsalah {
+    margin: 8px 0 0;
+    color: #db0000;
+    font-size: 0.85rem;
+}
+.popupbtn{
+    width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #2b2b2b;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.popupbtn :hover{
+    background-color: #8A1717;
+}
 /* Navbar */
 .navbar{
     padding: 30px 0;
@@ -58,6 +130,21 @@ body{
    background-color: #8a1717;
    color: white;
    font-weight: bold;
+}
+.navbar-box .menu button{
+    list-style-type: none;
+    color: white;
+    background-color: #141414;
+    border: none;
+    display: inline-block;
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.navbar-box .menu button:hover{
+    background-color: #8a1717;
+    color: white;
+    font-weight: bold;
 }
 /* Navbar */
 
@@ -241,4 +328,4 @@ header svg{
 }
 
 /* Tentang */
-
+/* Secret */

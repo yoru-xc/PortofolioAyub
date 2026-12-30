@@ -41,7 +41,6 @@
         })
     </script>
 <body>
-   
 <header>
 
   <!-- Navbar -->
@@ -49,16 +48,32 @@
     <div class="container">
         <div class="navbar-box">
             <ul class="menu">
-                <li><a href="#Tentang">Tentang</a></li>
-                <li><a href="hobi.html">Hobi</a></li>
-                <li><a href="#Kontak">Kontak</a></li>
+                <li><a href="#Tentang">About</a></li>
+                <li><a href="hobi.html">Hoby</a></li>
+                <li><a href="#Kontak">contact</a></li>
+                <button id="secret">Secret</button>
             </ul>
         </div> 
     </div>
    </div>
  
    <!-- Navbar -->
-
+<!-- secret -->
+<div class="popup" id="popup">
+    <div class="kotakpopup">
+        <h2>Secret</h2>
+        <p>emng tau passwordnya?</p>
+        <form action="#">
+            <div class="password">
+                <h3>Password</h3>
+                <input type="password" class="pass-input" placeholder="coba masukin sini"/>
+                <p class="passsalah" id="passsalah" hidden> waduhh, ngawur</p>
+            </div>
+            <button type="submit" class="popupbtn">okelah</button>
+        </form>
+        <button id="gtw" class="popupbtn">ga jadi</button>
+    </div>
+</div>
     <!-- MP4 -->
      <div class="video">
         <video autoplay muted loop playsinline>
@@ -212,7 +227,8 @@
 <!-- Wave -->
 
 <!-- JS -->
-     <script src="./dist/js/script.js"></script>
+     <script src="./dist/js/secret.js"></script>
+     <script src="./dist/js/cursor.js"></script>
 
 <!-- Typed Js -->
  <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
